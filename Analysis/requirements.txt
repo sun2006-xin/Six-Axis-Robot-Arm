@@ -1,0 +1,4 @@
+cadquery==2.6.1
+numpy==2.4.6
+trimesh==5.2.5
+python-fcl==0.7.0.11

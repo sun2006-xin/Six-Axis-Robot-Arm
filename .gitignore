@@ -1,4 +1,3 @@
-*.brep
 __pycache__/
 *.py[cod]
 .venv/
@@ -9,15 +8,6 @@ __pycache__/
 *.sld*
 *.zip
 *.pdf
-Sources/*
-!Sources/origin.csv
-Design/anim*.png
 .DS_Store
 Thumbs.db
-
-!R03/Review_R03.pdf
-R03/axes.npy
-R03/temp.json
-R03/items.csv
-R03/release.csv
-R03/sw.csv
+build/

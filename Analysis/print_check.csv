@@ -1,0 +1,4 @@
+filename,watertight,winding,triangles,X_mm,Y_mm,Z_mm,mm3
+P01_Finger.stl,True,True,868,50.0,14.0,16.5,4715.4097153518205
+P02_Pad.stl,True,True,12,22.0,14.0,3.0,924.0
+P03_Bridge.stl,True,True,476,18.0,34.0,4.0,2258.104833688576
