@@ -1,0 +1,10 @@
+* -text
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.stl binary
+*.npy binary
+*.png binary
+*.mp4 binary
+*.step binary
+*.dxf binary

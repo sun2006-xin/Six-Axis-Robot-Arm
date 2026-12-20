@@ -1,0 +1,16 @@
+*.brep
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.tmp
+~$*
+*.SLD*
+*.sld*
+*.zip
+*.pdf
+Sources/*
+!Sources/origin.csv
+Design/anim*.png
+.DS_Store
+Thumbs.db

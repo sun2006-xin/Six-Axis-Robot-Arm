@@ -1,0 +1,9 @@
+# Main packages in the R02 export environment (Python 3.11, Windows).
+cadquery==2.6.1
+cadquery-ocp==7.8.1.1.post1
+numpy==2.4.6
+trimesh==5.2.5
+python-fcl==0.7.0.11
+vtk==9.3.1
+pillow==13.0.0
+imageio-ffmpeg==0.8.2
