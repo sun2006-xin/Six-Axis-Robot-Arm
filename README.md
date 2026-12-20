@@ -1,54 +1,51 @@
-# Skydive Arm · 六轴机械臂
+# 六轴机械臂
 
-**R02 冻结版 · 数字样机 · 未制造、未上电**
+**开源机械臂 · R03 建模与离线仿真**
 
-Skydive 是一台桌面六轴机械臂的开放设计。当前可以从同一套关节参数出发，查看装配、回放轨迹、检查碰撞，再让虚拟工具点跟踪合成相机里的红色目标。长期目标是用真实相机和夹具完成感知、抓取与反馈控制。
+一台面向桌面抓放任务的六轴机械臂。用同一套几何模型研究夹爪、双相机、线束与工作空间，再用离线程序比较搬运路线。当前阶段不接电机、不做实物验证。
 
-[下载 R02 公开包](https://github.com/sun2006-xin/Skydive-Arm/releases/tag/v0.2.0) · [16 秒运动视频](Simulation/Skydive_R02.mp4) · [设计来源](docs/ORIGINS.md) · [工程报告](docs/ENGINEERING.md) · [下一阶段](ROADMAP.md)
+[看 16 秒抓放视频](R03/Arm_R03.mp4) · [整机 STEP](R03/Arm_R03.step) · [夹爪 STEP](R03/Gripper_R03.step) · [41 页零件评审图](R03/Review_R03.pdf) · [工程记录](R03/README.md)
 
-![R02 运动学演示初始帧，右侧为六个关节角，橙线为主线束路径](docs/pose.png)
+![工位全景与指尖跟随画面](R03/frame120.png)
 
-图和视频记录了含厂家电机外形的工程版。公开 STEP 和 URDF 采用项目自行生成的阶梯圆柱表示电机，保留关节轴、连杆和安装位置。外观差异见[两种模型的对应关系](docs/ORIGINS.md)。
+## 从哪里开始
 
-## 第一次打开
-
-| 想做什么 | 打开哪个文件 | 可以看什么 |
+| 目标 | 文件 | 使用要点 |
 |---|---|---|
-| 看整机 | [Skydive_R02_Public.step](Skydive_R02_Public.step) | 用 SOLIDWORKS 等 CAD 软件导入。装配处于初始姿态，STEP 不保留运动配合 |
-| 看结构 | [零件目录](Neutral/) 和 [物料表](R02_BOM.csv) | 7 件结构件、1 套轴承的空间预留、53 颗简化螺钉以及线束参考 |
-| 看六个轴怎么动 | [视频](Simulation/Skydive_R02.mp4) 和 [9 个姿态](Simulation/keyframes.csv) | 每两秒一组角度，可对照 SOLIDWORKS 回放记录 |
-| 看碰撞在哪里 | [反例截图](Simulation/forbidden.png) 和 [干涉清单](Simulation/forbidden_113.csv) | 腕部支架会碰到底座。该姿态禁止用于实机 |
-| 做算法开发 | [URDF](Robot/Skydive_R02.urdf) 和 [跟踪示例](Robot/track.py) | 下载整个仓库，保留 meshes 目录。先读取 [初始角](Robot/home_rad.csv) |
-| 改零件尺寸 | [参数化源码](Design/design.py) 和 [重建指南](Design/README.md) | 例如搜索 `02_Upper160` 查看上臂的孔位、轮廓和减重槽 |
+| 查看工位 | [工位模型](R03/Arm_R03.step) 与 [原生装配截图](R03/Station_R03.png) | STEP 使用自建电机包络，截图来自含厂商模型的本地 SOLIDWORKS 工程 |
+| 找零件 | [新增件清单](R03/parts.csv)、[单件 STEP](R03/Parts/)、[本体零件](Neutral/) | 工具盘改用 R03 的 M3 底孔版本，避免混用旧件 |
+| 预览打印 | [30 个 STL](R03/Print/) 与 [网格检查](R03/print_check.csv) | 单位 mm，供切片与几何试装评审。承力、连接和工艺未放行 |
+| 研究运动 | [URDF](R03/Arm_R03.urdf)、[轨迹](R03/cycle.csv)、[控制程序](R03/control.py) | 保留 meshes 相对路径，关节角在 CSV 中用度，在 URDF 中用弧度 |
+| 查看检查结果 | [干涉采样](R03/clearance.csv)、[双路线对比](R03/planner.json)、[电气及机械假设](R03/ENGINEERING.md) | 含已知问题、简化模型和适用范围 |
 
-## 设计基线
+## 先跑一个离线控制例子
 
-肩轴高 **175 mm**，肩到肘和肘到腕的中心距各 **160 mm**。伸直时从肩轴到工具盘外端面 **417.2 mm**，另设 **60 mm** 虚拟工具偏移。估算干重约 **4.91 kg**，另预留线束 90 g。工具与物体合计 200 g 是计算工况，实机额定负载未知。
-
-| 轴 | 自由度 | 关节模组 | 初始角 |
-|---|---|---|---:|
-| J1 | 底座回转 | AK60-39 | 0° |
-| J2 | 肩部俯仰 | AK60-39 | 72° |
-| J3 | 肘部俯仰 | AK45-36 | 88° |
-| J4 | 前臂回转 | AK45-10 | 0° |
-| J5 | 腕部俯仰 | AK45-10 | −31° |
-| J6 | 工具旋转 | AK45-10 | 0° |
-
-## 复现一个最小示例
-
-安装 Python 3.11，在仓库根目录的独立环境运行以下命令。只做这一步无须 CAD 软件、相机或电机。
+使用 Python 3.11，在仓库根目录的独立环境里运行。无需 ROS 2 或机器人硬件。
 
 ```sh
 python -m pip install numpy
-python Robot/track.py
+python R03/motion.py
+python R03/control.py
 ```
 
-程序生成合成目标，求解关节角，并覆盖 [Robot/tracking.csv](Robot/tracking.csv)。最后输出位置和姿态残差。冻结记录共 121 帧，最大位置残差约 0.184 mm，仅用于检查理想运动学算法。全部文件均为离线研究用途。
+这会更新轨迹及模拟关节反馈文件。程序根据合成红色目标的位置确认工位，完成两点抓放的参考轨迹计算，并将跟踪误差与故障停机结果写入 [controls.json](R03/controls.json)。控制器和物块附着是两个独立的数值模型。完整重建见 [R03 说明](R03/README.md)。
 
-> **请勿直接采购、加工或下发轨迹。** 目前没有实体验证，支承、螺纹、线束、制动和保护系统尚未定型。宽范围抽样中有 47 / 1,200 个姿态出现碰撞候选。收窄范围后的离散结果也不能保证连续运动安全。详见[检查边界](docs/ENGINEERING.md)。
+## 工作空间里有什么
 
-## 参与和授权
+![SOLIDWORKS 工位，顶部为深度相机占位，右侧为观察相机，左侧为控制柜](R03/Station_R03.png)
 
-欢迎提交有图号、单位、姿态和复现步骤的 [Issue](https://github.com/sun2006-xin/Skydive-Arm/issues)。请先读[贡献指南](CONTRIBUTING.md)和[版本记录](CHANGELOG.md)。
+两段关节中心距均为 160 mm，肩轴高 175 mm，工具盘到夹持中心 81 mm。示例物块为 30 × 40 × 24 mm，指间距从 40 mm 收到 24 mm。模型没有测量夹持力，也没有模拟摩擦滑落。
 
-项目硬件设计按 [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt) 发布，程序和项目自编文档按 [MIT](LICENSE) 发布。范围及第三方来源见 [NOTICE](NOTICE.md)。
+| 关节 | 模组 | 初始角 |
+|---|---|---|
+| J1、J2 | AK60-39 | 0°、72° |
+| J3 | AK45-36 | 88° |
+| J4、J5、J6 | AK45-10 | 0°、−31°、0° |
+
+## 历史和参与
+
+- [R01 与 R02 的设计来源](docs/ORIGINS.md) · [R02 工程记录](docs/ENGINEERING.md) · [原始冻结包](https://github.com/sun2006-xin/Six-Axis-Robot-Arm/releases/tag/v0.2.0)
+- [后续仿真计划](ROADMAP.md) · [变更记录](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md) · [问题反馈](https://github.com/sun2006-xin/Six-Axis-Robot-Arm/issues)
+- 自编硬件设计按 [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt) 发布，程序和自编文档按 [MIT](LICENSE) 发布。第三方权利与来源见 [NOTICE](NOTICE.md)。
+
+**使用限制**　当前公开文件适合建模、切片预览和离线研究。请勿根据清单直接采购或加工，也不要把 CSV 当作电机指令。

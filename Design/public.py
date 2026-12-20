@@ -41,7 +41,7 @@ colors=[row[2] for row in items]
 folder=D/'Robot'/'meshes'
 folder.mkdir(exist_ok=True,parents=True)
 groups=defaultdict(list)
-assembly=cq.Assembly(name="Skydive_R02_Public")
+assembly=cq.Assembly(name="Arm_R02_Public")
 poses=fk(home)
 for (i,n,role,s),col in zip(parts,colors):
     groups[i,col].append(tess(s))
@@ -50,5 +50,5 @@ for (i,n,role,s),col in zip(parts,colors):
     assembly.add(move(s,poses[i]),name=name,color=cq.Color(*rgb))
 for (i,col),meshes in groups.items():
     tm.util.concatenate(meshes).export(str(folder/f'L{i}_{col}.stl'))
-assembly.save(str(D/'Skydive_R02_Public.step'))
+assembly.save(str(D/'Arm_R02_Public.step'))
 print(len(parts),'components,',len(groups),'visual meshes')

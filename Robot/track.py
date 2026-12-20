@@ -1,4 +1,4 @@
-"""Skydive R02 • Offline kinematic example. No hardware transport.
+"""六轴机械臂 R02 • Offline kinematic example. No hardware transport.
 Run with Python 3.11 and numpy. Positions in m, angles in radians.
 The simulated camera is an ideal pinhole. A target disk is synthetic.
 """
@@ -8,7 +8,7 @@ from xml.etree import ElementTree as ET
 import numpy as np
 
 root = Path(__file__).resolve().parent
-model = ET.parse(root/'Skydive_R02.urdf').getroot()
+model = ET.parse(root/'Arm_R02.urdf').getroot()
 chain = model.findall("joint")
 def vec(element, key="xyz"):
     return np.fromstring(element.attrib[key],sep=' ')

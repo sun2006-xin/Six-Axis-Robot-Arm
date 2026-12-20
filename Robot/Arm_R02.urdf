@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<robot name="skydive_r02">
+<robot name="arm_r02">
   <link name="L0">
     <visual>
       <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />

@@ -38,7 +38,7 @@ save SW_8.png True e=0 w=0
 children 75
 rel maxErr 2.22044604925031E-16 needs 0
 save True 0 0
-Skydive_R02_Master.SLDASM dirty=False needs=0
+Arm_R02_Master.SLDASM dirty=False needs=0
 S2G_L4_Roll-1 False 961.262 -275.637 0 275.637 961.262 0 0 0 1000 -104.359 196.271 0 1000 0 0 0
 S2G_L6_Tool-1 False 681.998 -731.354 0 731.354 681.998 0 0 0 1000 -14.995 342.1 0 1000 0 0 0
 S2G_L5_Pitch-1 False 681.998 -731.354 0 731.354 681.998 0 0 0 1000 -14.995 342.1 0 1000 0 0 0

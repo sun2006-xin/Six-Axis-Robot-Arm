@@ -1,0 +1,778 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="six_axis_arm">
+  <link name="L0">
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L0263949">
+        <color rgba="0.1490196078 0.2235294118 0.2862745098 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L0374451">
+        <color rgba="0.2156862745 0.2666666667 0.3176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_293E50.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L0293E50">
+        <color rgba="0.1607843137 0.2431372549 0.3137254902 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_293E50.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_8B99A6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L08B99A6">
+        <color rgba="0.5450980392 0.6 0.6509803922 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_8B99A6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_25272A.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L025272A">
+        <color rgba="0.1450980392 0.1529411765 0.1647058824 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_25272A.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L0207C8C">
+        <color rgba="0.1254901961 0.4862745098 0.5490196078 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L0_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="L1">
+    <visual>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L1263949">
+        <color rgba="0.1490196078 0.2235294118 0.2862745098 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_8797A6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L18797A6">
+        <color rgba="0.5294117647 0.5921568627 0.6509803922 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_8797A6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L1374451">
+        <color rgba="0.2156862745 0.2666666667 0.3176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_35738A.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L135738A">
+        <color rgba="0.2078431373 0.4509803922 0.5411764706 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_35738A.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L1F39831">
+        <color rgba="0.9529411765 0.5960784314 0.1921568627 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.095" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L1_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J1" type="revolute">
+    <parent link="L0" />
+    <child link="L1" />
+    <origin xyz="0 0 0.08" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.6457718232379019" upper="0.6457718232379019" velocity="1" effort="24" />
+  </joint>
+  <link name="L2">
+    <visual>
+      <origin xyz="0 0.025 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L2_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L2263949">
+        <color rgba="0.1490196078 0.2235294118 0.2862745098 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0.025 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L2_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0.025 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L2_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L2374451">
+        <color rgba="0.2156862745 0.2666666667 0.3176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0.025 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L2_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0.025 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L2_E0E8EC.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L2E0E8EC">
+        <color rgba="0.8784313725 0.9098039216 0.9254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0.025 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L2_E0E8EC.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0.025 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L2_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L2207C8C">
+        <color rgba="0.1254901961 0.4862745098 0.5490196078 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0.025 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L2_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J2" type="revolute">
+    <parent link="L1" />
+    <child link="L2" />
+    <origin xyz="0 -0.025 0.095" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0.8377580409572782" upper="1.6580627893946132" velocity="1" effort="24" />
+  </joint>
+  <link name="L3">
+    <visual>
+      <origin xyz="-0.16 -0.0295 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L3_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L3263949">
+        <color rgba="0.1490196078 0.2235294118 0.2862745098 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.16 -0.0295 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L3_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.16 -0.0295 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L3_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L3374451">
+        <color rgba="0.2156862745 0.2666666667 0.3176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.16 -0.0295 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L3_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.16 -0.0295 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L3_35738A.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L335738A">
+        <color rgba="0.2078431373 0.4509803922 0.5411764706 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.16 -0.0295 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L3_35738A.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.16 -0.0295 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L3_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L3207C8C">
+        <color rgba="0.1254901961 0.4862745098 0.5490196078 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.16 -0.0295 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L3_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J3" type="revolute">
+    <parent link="L2" />
+    <child link="L3" />
+    <origin xyz="0.16 0.0545 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="1.1344640137963142" upper="1.9024088846738192" velocity="1" effort="8" />
+  </joint>
+  <link name="L4">
+    <visual>
+      <origin xyz="-0.282 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L4_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L4263949">
+        <color rgba="0.1490196078 0.2235294118 0.2862745098 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.282 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L4_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.282 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L4_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L4374451">
+        <color rgba="0.2156862745 0.2666666667 0.3176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.282 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L4_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.282 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L4_E0E8EC.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L4E0E8EC">
+        <color rgba="0.8784313725 0.9098039216 0.9254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.282 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L4_E0E8EC.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J4" type="revolute">
+    <parent link="L3" />
+    <child link="L4" />
+    <origin xyz="0.122 -0.0295 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.7853981633974483" upper="0.7853981633974483" velocity="1" effort="2.5" />
+  </joint>
+  <link name="L5">
+    <visual>
+      <origin xyz="-0.32 0.0222 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L5_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L5263949">
+        <color rgba="0.1490196078 0.2235294118 0.2862745098 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.32 0.0222 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L5_263949.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.32 0.0222 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L5_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L5374451">
+        <color rgba="0.2156862745 0.2666666667 0.3176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.32 0.0222 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L5_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.32 0.0222 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L5_35738A.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L535738A">
+        <color rgba="0.2078431373 0.4509803922 0.5411764706 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.32 0.0222 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L5_35738A.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J5" type="revolute">
+    <parent link="L4" />
+    <child link="L5" />
+    <origin xyz="0.038 -0.0222 0" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-0.8028514559173916" upper="0.3490658503988659" velocity="1" effort="2.5" />
+  </joint>
+  <link name="L6">
+    <visual>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L6374451">
+        <color rgba="0.2156862745 0.2666666667 0.3176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_374451.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_ED942D.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L6ED942D">
+        <color rgba="0.9294117647 0.5803921569 0.1764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_ED942D.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_92AAB9.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L692AAB9">
+        <color rgba="0.5725490196 0.6666666667 0.7254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_92AAB9.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L6207C8C">
+        <color rgba="0.1254901961 0.4862745098 0.5490196078 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_243848.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L6243848">
+        <color rgba="0.1411764706 0.2196078431 0.2823529412 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_243848.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="L6F39831">
+        <color rgba="0.9529411765 0.5960784314 0.1921568627 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4112 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/L6_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="J6" type="revolute">
+    <parent link="L5" />
+    <child link="L6" />
+    <origin xyz="0.0912 0.0222 0" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.4835298641951802" upper="1.4835298641951802" velocity="1" effort="2.5" />
+  </joint>
+  <link name="tcp" />
+  <joint name="tool_offset" type="fixed">
+    <parent link="L6" />
+    <child link="tcp" />
+    <origin xyz="0.087 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="jaw_A">
+    <visual>
+      <origin xyz="-0.4172 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_A_E1E8ED.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="jaw_AE1E8ED">
+        <color rgba="0.8823529412 0.9098039216 0.9294117647 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4172 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_A_E1E8ED.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.4172 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_A_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="jaw_AF39831">
+        <color rgba="0.9529411765 0.5960784314 0.1921568627 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4172 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_A_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="slide_jaw_A" type="prismatic">
+    <parent link="L6" />
+    <child link="jaw_A" />
+    <origin xyz="0.006 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.004" upper="0.020" velocity="0.025" effort="10" />
+  </joint>
+  <link name="jaw_B">
+    <visual>
+      <origin xyz="-0.4172 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_B_E1E8ED.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="jaw_BE1E8ED">
+        <color rgba="0.8823529412 0.9098039216 0.9294117647 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4172 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_B_E1E8ED.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.4172 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_B_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="jaw_BF39831">
+        <color rgba="0.9529411765 0.5960784314 0.1921568627 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="-0.4172 0 0" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/jaw_B_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="slide_jaw_B" type="prismatic">
+    <parent link="L6" />
+    <child link="jaw_B" />
+    <origin xyz="0.006 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0.004" upper="0.020" velocity="0.025" effort="10" />
+    <mimic joint="slide_jaw_A" multiplier="1" offset="0" />
+  </joint>
+  <link name="station">
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="station207C8C">
+        <color rgba="0.1254901961 0.4862745098 0.5490196078 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_207C8C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_92AAB9.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="station92AAB9">
+        <color rgba="0.5725490196 0.6666666667 0.7254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_92AAB9.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_243848.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="station243848">
+        <color rgba="0.1411764706 0.2196078431 0.2823529412 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_243848.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_586D7B.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="station586D7B">
+        <color rgba="0.3450980392 0.4274509804 0.4823529412 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_586D7B.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_159FBB.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="station159FBB">
+        <color rgba="0.08235294118 0.6235294118 0.7333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_159FBB.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_E1E8ED.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="stationE1E8ED">
+        <color rgba="0.8823529412 0.9098039216 0.9294117647 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_E1E8ED.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="stationF39831">
+        <color rgba="0.9529411765 0.5960784314 0.1921568627 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_F39831.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_EDB326.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="stationEDB326">
+        <color rgba="0.9294117647 0.7019607843 0.1490196078 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_EDB326.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_DF423C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="stationDF423C">
+        <color rgba="0.8745098039 0.2588235294 0.2352941176 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_DF423C.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_344653.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="station344653">
+        <color rgba="0.2039215686 0.2745098039 0.3254901961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.175" rpy="1.57079632679 0 0" />
+      <geometry>
+        <mesh filename="meshes/station_344653.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="frame" type="fixed">
+    <parent link="L0" />
+    <child link="station" />
+    <origin xyz="0 0 0" />
+  </joint>
+  <link name="overhead_optical" />
+  <joint name="overhead_optical_mount" type="fixed">
+    <parent link="station" />
+    <child link="overhead_optical" />
+    <origin xyz="0.205 0 0.598" rpy="3.14159265359 0 0" />
+  </joint>
+  <link name="side_optical" />
+  <joint name="side_optical_mount" type="fixed">
+    <parent link="station" />
+    <child link="side_optical" />
+    <origin xyz="0.498 0 0.05" rpy="-1.57079632679 0 1.57079632679" />
+  </joint>
+</robot>

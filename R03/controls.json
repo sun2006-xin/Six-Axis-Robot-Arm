@@ -1,0 +1,60 @@
+{
+  "normal": {
+    "peak_before_stop_deg": 0.10625993153574598,
+    "latched": false,
+    "release_enabled": true,
+    "final_speed_deg_s": 0.11761101830252854
+  },
+  "stale": {
+    "peak_before_stop_deg": 0.10569801550232683,
+    "latched": true,
+    "release_enabled": false,
+    "final_speed_deg_s": 7.169990592071141e-143
+  },
+  "overcurrent": {
+    "peak_before_stop_deg": 0.10569801550232683,
+    "latched": true,
+    "release_enabled": false,
+    "final_speed_deg_s": 7.169990592071141e-143
+  },
+  "estop": {
+    "peak_before_stop_deg": 0.10569801550232683,
+    "latched": true,
+    "release_enabled": false,
+    "final_speed_deg_s": 7.169990592071141e-143
+  },
+  "overvoltage": {
+    "peak_before_stop_deg": 0.10569801550232683,
+    "latched": true,
+    "release_enabled": false,
+    "final_speed_deg_s": 7.169990592071141e-143
+  },
+  "lost": "STOP: target lost",
+  "unreachable": "STOP: unreachable target",
+  "camera": {
+    "R": [
+      [
+        0.9999999738952607,
+        0.00012407306948978626,
+        0.0001918732714674827
+      ],
+      [
+        0.00019185929127193494,
+        0.00011267920257614619,
+        -0.9999999752467045
+      ],
+      [
+        -0.00012409468654577595,
+        0.9999999859546354,
+        0.00011265539506333637
+      ]
+    ],
+    "translation_mm": [
+      204.80584563238395,
+      422.99889517300164,
+      -0.16325046028324808
+    ],
+    "rms_mm": 0.4821731586062953
+  },
+  "synthetic_error_mm": 0.03999594965819546
+}

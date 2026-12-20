@@ -73,7 +73,7 @@ import xml.etree.ElementTree as E
 Q=np.array([[1.,0,0],[0,0,-1],[0,1,0]])
 folder=D/'Robot'
 def v(a):return ' '.join(f'{x:.10g}' for x in a)
-robot=E.Element('robot',name='skydive_r02')
+robot=E.Element('robot',name='arm_r02')
 pivots=np.vstack([[0,-175,0],axes[:,:3,3]])
 def origin(parent,p,orient=False):
  E.SubElement(parent,'origin',xyz=v(Q@p/1000),rpy='1.57079632679 0 0' if orient else '0 0 0')
@@ -98,6 +98,6 @@ for i in range(7):
   E.SubElement(j,'limit',lower=str(np.deg2rad(bounds[i-1,0])),upper=str(np.deg2rad(bounds[i-1,1])),velocity='1',effort=str(rated[i-1]))
 E.SubElement(robot,'link',name='tcp')
 j=E.SubElement(robot,'joint',name='tool_offset',type='fixed');E.SubElement(j,'parent',link='L6');E.SubElement(j,'child',link='tcp');origin(j,[66,0,0])
-E.indent(robot);E.ElementTree(robot).write(folder/'Skydive_R02.urdf',encoding='utf-8',xml_declaration=True)
+E.indent(robot);E.ElementTree(robot).write(folder/'Arm_R02.urdf',encoding='utf-8',xml_declaration=True)
 np.savetxt(folder/'home_rad.csv',[np.radians(home)],delimiter=',',header='J1,J2,J3,J4,J5,J6',comments='')
 

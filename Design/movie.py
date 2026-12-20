@@ -70,7 +70,7 @@ def draw(t):
  buf=vtk_to_numpy(screen.GetOutput().GetPointData().GetScalars()).reshape(H,W,3)[::-1]
  im=Image.fromarray(buf);a=ImageDraw.Draw(im);dark='#17313D';blue='#236278'
  a.rectangle((976,0,W,H),fill=dark)
- a.text((45,28),'SKYDIVE    /    R02',font=title,fill=dark);a.text((46,78),'六轴机械臂    ·    运动学仿真',font=body,fill=blue)
+ a.text((45,28),'6-AXIS ARM    /    R02',font=title,fill=dark);a.text((46,78),'六轴机械臂    ·    运动学仿真',font=body,fill=blue)
  a.text((1006,35),'关节角度',font=body,fill='white');a.text((1247,40),f'{t:05.2f} s',font=small,fill='#A9CBD2',anchor='ra')
  for i,b in enumerate(q):
   y=104+i*76
@@ -90,7 +90,7 @@ def mat4(t):
 if len(sys.argv)<3:
  for k in (0,4,8,12):draw(k).save('anim%d.png'%k)
 else:
- video=ff.write_frames(str(S/'Skydive_R02.mp4'),(W,H),fps=24,codec='libx264',quality=8,output_params=['-movflags','+faststart','-threads','4']);video.send(None)
+ video=ff.write_frames(str(S/'Arm_R02.mp4'),(W,H),fps=24,codec='libx264',quality=8,output_params=['-movflags','+faststart','-threads','4']);video.send(None)
  for k in range(384):
   video.send(draw(k/24).tobytes())
   if k%48==0:print(k,flush=True)
