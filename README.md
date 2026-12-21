@@ -18,7 +18,7 @@
 | 核对加工条件 | [23 页零件评审图](Drawings/R06.pdf)、[金属件 STEP](CAD/Metal)、[三视图 DXF](Drawings/Views)、[两张板件轮廓](Drawings/Profiles)。图纸尚缺完整公差和工艺签核 |
 | 修改或复算 | [重建说明](Source/REBUILD.md)、[仿真记录](Analysis)、[开发记录](开发记录.md)、[贡献说明](CONTRIBUTING.md) |
 
-## 用什么电机
+## 电机配置
 
 | 关节与数量 | 厂家规格 | 电压 | 减速比 | 额定 / 峰值扭矩 N·m | 额定转速 rpm | 额定 / 峰值电流 A | 单重 |
 |---|---|---|---|---|---|---|---|
@@ -38,7 +38,7 @@
 - [ST-3215-C010](https://www.feetechrc.com/Data/feetechrc/upload/file/20240428/6384991403763545451893182.pdf#page=5) 仅作外形替换候选。换电机先核接口图、供电、协议、花键、转角、输出侧零位、限位孔、负载和引线方向，再重跑干涉与动态计算。
 - [R04 商用夹爪](https://github.com/sun2006-xin/Six-Axis-Robot-Arm/tree/v0.4.0) 保持冻结。R05 的 G5 与历史 RB9 试装留在独立归档，不混入本版。
 
-## 夹得住吗
+## 夹爪测试
 
 ![100 g 圆柱的夹持与滑落对照](Media/Contact.png)
 
