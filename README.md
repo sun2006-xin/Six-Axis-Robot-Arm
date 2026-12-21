@@ -97,3 +97,5 @@
 ## 设计来源
 
 臂架、回转支承、末端转接、走线和计算程序由本项目设计。夹爪基于 [Robonine 的开源机构](https://github.com/roboninecom/SO-ARM100-101-102-Parallel-Gripper/tree/42b4e72ffc3777820dc9d307787ade6a4e7b5bab)，本版改了导向、齿条、托架、轴承固定和指垫。公开包不含受再分发限制或授权未确认的电机原始 CAD。硬件适用 [CERN-OHL-P-2.0](LICENSES/CERN-OHL-P-2.0.txt)，项目自编程序和文字适用 [MIT](LICENSE)。请保留 [来源与修改声明](NOTICE.md)。
+
+> **注：图纸，建模等等均由6.3Astra完成，目前没有硬件验证，实际电机选择，机体打印安装请仔细审查，自行修改，以免出现不适配问题**
