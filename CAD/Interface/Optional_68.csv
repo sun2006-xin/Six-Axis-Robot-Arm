@@ -1,0 +1,18 @@
+group,x,y,largest_diameter,note
+axis,0,0,6.2,clearance
+J6,-22,-18,6.2,"3.5 through, 6.2 counterbore depth 3.5"
+RB9,-4.949747468305833,-4.949747468305833,2.5,M3
+G5/PGE-pattern,-10,-10,2.5,M3
+J6,-22,18,6.2,"3.5 through, 6.2 counterbore depth 3.5"
+RB9,-4.949747468305833,4.949747468305833,2.5,M3
+G5/PGE-pattern,-10,10,2.5,M3
+J6,22,-18,6.2,"3.5 through, 6.2 counterbore depth 3.5"
+RB9,4.949747468305833,-4.949747468305833,2.5,M3
+G5/PGE-pattern,10,-10,2.5,M3
+J6,22,18,6.2,"3.5 through, 6.2 counterbore depth 3.5"
+RB9,4.949747468305833,4.949747468305833,2.5,M3
+G5/PGE-pattern,10,10,2.5,M3
+D40,20,0,3.3,M4
+D40,-20,0,3.3,M4
+D40,0,20,3.3,M4
+D40,0,-20,3.3,M4

@@ -7,7 +7,6 @@ __pycache__/
 *.SLD*
 *.sld*
 *.zip
-*.pdf
 .DS_Store
 Thumbs.db
 build/

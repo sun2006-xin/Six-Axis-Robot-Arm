@@ -1,0 +1,7 @@
+face,reference_link,qty,PCD,thread,coupon_hole,drawing_depth,engagement,nominal_reserve,largest_radial_center_error_to_link_mm
+AK60_39_rear,00_BearingBase,8,68,3,3.46,3,2,1,9.80777686799102e-12
+AK60_39_output,01_Turntable,3,30,4,4.46,4,3,1,2.073130961571197e-12
+AK45_36_rear,02_Upper170,4,47.0,3,3.46,5,4,1,7.254610015272108e-12
+AK45_36_output,03_Forearm,6,27.0,3,3.46,4.5,3,1.5,8.54914983309608e-14
+AK45_10_rear,03_Forearm,4,47.0,2.5,2.96,5,4,1,5.468946629062016e-12
+AK45_10_output,06_DrivePlate,3,27.0,2.5,2.96,6,4,2,2.4231501376285336e-12

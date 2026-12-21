@@ -1,0 +1,23 @@
+part,vs,overlap,distance_mm
+020,rod0,True,0.0
+020,rod1,True,0.0
+D6.0,rod0,True,0.0
+D6.0,rod1,True,0.0
+D6.1,rod0,False,0.04147
+D6.1,rod1,False,0.04147
+D6.2,rod0,False,0.09102
+D6.2,rod1,False,0.09102
+D6.3,rod0,False,0.14055
+D6.3,rod1,False,0.14055
+original,bearing gap 84,True,0.0
+original,bearing gap 64,True,0.0
+original,bearing gap 40,True,0.0
+original,bearing gap 24,True,0.0
+original,bearing gap 10,True,0.0
+original,bearing gap 0,True,0.0
+relief,bearing gap 84,False,0.05018
+relief,bearing gap 64,False,0.05018
+relief,bearing gap 40,False,0.05018
+relief,bearing gap 24,False,0.05018
+relief,bearing gap 10,False,0.05018
+relief,bearing gap 0,False,0.05018

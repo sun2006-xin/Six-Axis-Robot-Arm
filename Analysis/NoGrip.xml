@@ -1,0 +1,23 @@
+<mujoco>
+ <compiler angle="radian"/>
+ <option timestep="0.0005" gravity="0 0 -9.80665" integrator="implicitfast" cone="elliptic" impratio="10" iterations="100" tolerance="1e-10"/>
+ <default><geom condim="4" solref=".003 1" solimp=".95 .99 .0005" friction="0.35 .0002 .00001"/></default>
+ <worldbody>
+  <geom type="plane" size=".6 .6 .02" friction=".45 .001 .0001"/>
+  <body name="stage" gravcomp="1">
+   <inertial pos="0 0 0" mass="1000" diaginertia="1000 1000 1000"/>
+   <joint type="slide" axis="1 0 0"/><joint type="slide" axis="0 1 0"/><joint type="slide" axis="0 0 1"/>
+   <joint type="hinge" axis="0 0 1"/><joint type="hinge" axis="0 1 0"/>
+   <body gravcomp="1" pos="0 -0.0205 0">
+    <joint name="L" type="slide" axis="0 1 0" range="-.001 .014" damping="2" armature=".035"/>
+    <geom type="box" size=".007 .0015 .006" mass=".022" friction="0.35 .0002 .00001" />
+   </body><body gravcomp="1" pos="0 0.0205 0">
+    <joint name="R" type="slide" axis="0 -1 0" range="-.001 .014" damping="2" armature=".035"/>
+    <geom type="box" size=".007 .0015 .006" mass=".022" friction="0.35 .0002 .00001" />
+   </body>
+  </body>
+  <body name="part" pos=".2461995 -0.0896093 .03201"><freejoint/><geom type="cylinder" size=".012 .032" mass="0.1" euler="0 0 -0.3490658503988659"/></body>
+ </worldbody>
+ <equality><joint joint1="L" joint2="R" solref=".002 1"/></equality>
+ <actuator><position joint="L" kp="6000" kv="26" forcerange="-1e-05 1e-05"/><position joint="R" kp="6000" kv="26" forcerange="-1e-05 1e-05"/></actuator>
+ </mujoco>
