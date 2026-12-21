@@ -16,7 +16,7 @@ def projection(s,normal,u):
   BRepLib.BuildCurves3d_s(x,1e-6)
   for e in cq.Shape.cast(x).Edges():
    if e.Length()<.0001:continue
-   pts=[e.startPoint(),e.endPoint()] if e.geomType()=='LINE' else e.sample(.015)[0]
+   pts=[e.startPoint(),e.endPoint()] if e.geomType()=='LINE' else e.sample(.0006)[0]
    if e.IsClosed():pts.append(pts[0])
    lines.append([int(k>1),np.array([v.toTuple()[:2] for v in pts]).round(5).tolist()])
  return lines
@@ -24,7 +24,9 @@ def cylinders(s):
  for f in s.Faces():
   if f.geomType()!='CYLINDER':continue
   c=f._geomAdaptor().Cylinder();n=np.array(c.Axis().Direction().Coord());i=np.argmax(abs(n))
-  if abs(n[i])<.999999 or f.normalAt().dot(f.Center()-cq.Vector(*c.Location().Coord()))>1e-5:continue
+  u0,u1,v0,v1=f.uvBounds()
+  normal,point=f.normalAt((u0+u1)/2,(v0+v1)/2)
+  if abs(n[i])<.999999 or normal.dot(point-cq.Vector(*c.Location().Coord()))>=0:continue
   q=list(c.Location().Coord());q.pop(i);b=f.BoundingBox();w='XYZ'[i]
   yield [w,''.join(z for z in 'XYZ' if z!=w),*q,2*c.Radius(),getattr(b,w.lower()+'min'),getattr(b,w.lower()+'max')]
 if __name__=='__main__':

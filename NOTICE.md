@@ -24,3 +24,5 @@ SPDX-License-Identifier: CERN-OHL-P-2.0
 [原始仓库及固定提交](https://github.com/roboninecom/SO-ARM100-101-102-Parallel-Gripper/tree/42b4e72ffc3777820dc9d307787ade6a4e7b5bab) · [原声明](Source/rb9/NOTICE) · [许可范围](Source/rb9/LICENSING.md)
 
 2026-12-21 · Six-Axis-Robot-Arm contributors 修改了夹爪框架、导杆配合、齿条背面及侧唇、轴承压紧与螺钉表达、锁销位置、腕部托架、转接界面、摩擦垫与装配行程。Source/rb9 中上游模型保留原样。衍生硬件与装配模型按 CERN-OHL-P-2.0 发布。上游 NOTICE 中提及的第三方整臂网格和其他示例未随本版分发。
+
+2026-12-21 · R06.1 更新了单件网格朝向与精度、试装样形、接口图和试配表，未改动 Robonine 源模型。

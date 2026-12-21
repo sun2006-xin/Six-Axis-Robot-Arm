@@ -14,7 +14,7 @@ def main():
     dest.mkdir(parents=True,exist_ok=False)
     shutil.copytree(src,dest/'Source',ignore=shutil.ignore_patterns('__pycache__'))
     (dest/'Analysis').mkdir()
-    jobs='read9 fit9 fixcad build gearfit interface gauges routes9 views draw flats inspectplates verify optimize sensitivity'.split()
+    jobs='read9 fit9 fixcad build gearfit interface gauges routes9 views draw flats inspectplates printprep holemap fits access wiring verify review optimize sensitivity'.split()
     if args.simulation or args.video:
         jobs+='physics loads contactcheck wrist stopcheck space guard'.split()
     if args.video:
@@ -27,7 +27,7 @@ def main():
     shutil.copyfile(dest/'BOM_CAD.csv',dest/'Analysis/components.csv')
     with (dest/'Analysis/models.csv').open() as f:
         rows=list(csv.DictReader(f))
-    if len(rows)!=46 or any(r['valid']!='True' for r in rows):
+    if len(rows)!=60 or any(r['valid']!='True' for r in rows):
         raise RuntimeError('Check Analysis/models.csv')
     print('Rebuilt',len(rows),'models in',dest)
 if __name__=='__main__':
