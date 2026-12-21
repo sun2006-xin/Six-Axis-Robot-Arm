@@ -22,3 +22,21 @@ py -3.11 -m venv .venv
 ~~~powershell
 python Source/slicecheck.py "C:/path/to/prusa-slicer-console.exe"
 ~~~
+
+## R06.2 工程图
+
+从带 CAD 与 Drawings 的仓库根目录执行。Windows 字体需包含微软雅黑及粗体。以下步骤重新输出图册及预览，建议在独立副本中进行。PyMuPDF 用于合并与回读 PDF，单独安装。请使用未经修改的 R06.1 几何基线。爆炸组、图注、姿态还原和剖面位置绑定该版实体顺序，改变几何时须重新核对，不能仅刷新预览。
+
+~~~powershell
+python -m pip install PyMuPDF
+foreach ($mode in 'details','guides','front','top','side','iso','explode','metal') {
+    python Source/atlas_geometry.py build/atlas $mode
+    if ($LASTEXITCODE -ne 0) { throw $mode }
+}
+python Source/atlas.py build/atlas build
+python Source/motor_mount.py charts
+python Source/check_atlas.py build/R06.2_Drawings.pdf
+python Source/sheet_transfer.py build/R06.2_Drawings.pdf build/sheets
+~~~
+
+最后一步仅用于生成按纸面比例传递的 DXF，不能按 1:1 下料。在 SOLIDWORKS 2025 中将 Model 布局导入 A3 工程图，单位为毫米，纸面导入比例 1:1。移除空白模板页并关闭重复图框，按页保存 SLDDRW，逐页重开。导入文字和线条与三维模型无关联，虚线与填充以原始 PDF 为准。只需要修改孔位时直接用 Drawings/Mounts 下的毫米 DXF。

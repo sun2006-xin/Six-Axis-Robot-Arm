@@ -1,0 +1,7 @@
+{
+  "description": "Hypothetical wrist motor for layout checks only. No product fit implied.",
+  "axis":"J6",
+  "motor_face_span":33.2,
+  "rear":{"outside":54,"center":16,"plate":6,"count":4,"pcd":40,"first_deg":0,"through":3.5,"head":6.2,"head_depth":3.5},
+  "out":{"outside":37,"center":10,"plate":6,"count":3,"pcd":24,"first_deg":15,"through":3,"head":5.4,"head_depth":3}
+}

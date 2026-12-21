@@ -5,7 +5,7 @@ from OCP.HLRAlgo import HLRAlgo_Projector
 from OCP.gp import gp_Ax2,gp_Pnt,gp_Dir
 from OCP.BRepLib import BRepLib
 D=Path('Drawings');D.mkdir(exist_ok=True)
-Path('views').mkdir(exist_ok=True)
+if __name__=='__main__':Path('views').mkdir(exist_ok=True)
 def projection(s,normal,u):
  hlr=HLRBRep_Algo();hlr.Add(s.wrapped)
  hlr.Projector(HLRAlgo_Projector(gp_Ax2(gp_Pnt(),gp_Dir(*normal),gp_Dir(*u))))
